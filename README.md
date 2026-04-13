@@ -2,7 +2,7 @@
 # Platformer Game - Kodland Tutor Test
 
 ## How to run:
-
+ okoknjbhbjb
 1. Install Python 3.10+
 2. Install PgZero:
 ```
